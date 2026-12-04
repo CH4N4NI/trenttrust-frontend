@@ -193,7 +193,7 @@ export default function ListingMarketplace() {
         <form
           onSubmit={(e) => {
             e.preventDefault();
-            navigate("/listing-review");
+            navigate("/marketplace-review");
           }}
           className="mt-5 min-w-0 rounded-3xl border border-[#e6e4cf] bg-[#fffff9] p-3.5 md:mt-6 md:rounded-[40px] md:border-2 md:border-neutral-900/55 md:p-10"
         >
@@ -378,7 +378,7 @@ export default function ListingMarketplace() {
               </button>
               <button
                 type="button"
-                onClick={() => navigate("/listing-review")}
+                onClick={() => navigate("/marketplace-review")}
                 className="flex h-[50px] flex-1 items-center justify-center gap-2 rounded-full border border-[#e0c3f7] bg-[#F0D7FF] text-[15px] font-semibold text-[#02503f] transition hover:brightness-95 md:h-[46px] md:flex-none md:rounded-xl md:border-neutral-900 md:px-6 md:text-[14.5px] md:font-medium md:text-neutral-900"
               >
                 Continue to review <img src="/img/Rightarrow.png" alt="" className="h-4 w-4 object-contain" />
@@ -386,7 +386,7 @@ export default function ListingMarketplace() {
             </div>
             <button
               type="button"
-              onClick={() => navigate("/listing-type")}
+              onClick={() => navigate("/listings")}
               className="flex items-center justify-center gap-2 text-[13.5px] text-neutral-500 hover:text-neutral-800 md:text-[14px]"
             >
               <img src="/img/Back Arrow.png" alt="" className="h-4 w-4 object-contain opacity-60" />

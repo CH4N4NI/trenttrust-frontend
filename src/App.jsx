@@ -15,6 +15,8 @@ import Messages from "./pages/Messages";
 import ListingType from "./pages/ListingType";
 import ListingHousing from "./pages/ListingHousing";
 import ListingMarketplace from "./pages/ListingMarketplace";
+import HousingReview from "./pages/HousingReview";
+import MarketplaceReview from "./pages/MarketplaceReview";
 
 
 function App() {
@@ -37,6 +39,8 @@ function App() {
         <Route path="/listings" element={<ListingType />} />
         <Route path="/post/housing" element={<ListingHousing />} />
         <Route path="/post/marketplace" element={<ListingMarketplace />} />
+        <Route path="/housing-review" element={<HousingReview />} />
+        <Route path="/marketplace-review" element={<MarketplaceReview />} />
       </Routes>
     </BrowserRouter>
   );
